@@ -1,0 +1,33 @@
+body {
+    background: #f8f9fa;
+    font-family: "Poppins", sans-serif;
+}
+h1 {
+    font-weight: 700;
+    color: #333;
+}
+.card {
+    border-radius: 12px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.15);
+}
+.card-title {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #222;
+}
+.card-text {
+    font-size: 0.9rem;
+}
+.card .fw-bold {
+    font-size: 1rem;
+    color: #007bff;
+}
+.card button {
+    border-radius: 8px;
+    font-weight: 600;
+    padding: 8px;
+}
